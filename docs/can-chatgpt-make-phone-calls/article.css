@@ -1,1 +1,2 @@
 .prose section a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.ce-name{white-space:nowrap}

@@ -70,5 +70,19 @@
     "date": "2026-05-28",
     "title": "Your AI Tools Can Write Poetry. But They Still Can’t Call Your Pharmacy",
     "description": "AI tools have become incredibly smart. But the real world still runs on phone calls. That’s the gap CALL-E was built to solve."
+  },
+  {
+    "url": "/can-chatgpt-make-phone-calls/",
+    "image": {
+      "src": "/blog-chatgpt-calls.png",
+      "alt": "A ringing yellow rotary phone linked by a coiled cord to the CALL-E mascot, with the words It asks. You answer. It calls.",
+      "width": "1536",
+      "height": "1024"
+    },
+    "category": "Product",
+    "date": "2026-12-28",
+    "title": "Can ChatGPT make phone calls for me? Yes, with CALL-E",
+    "description": "Most people can’t make calls with ChatGPT alone yet. See how CALL-E in ChatGPT plans the call, asks you to confirm, dials and reports back.",
+    "chartCover": true
   }
 ]

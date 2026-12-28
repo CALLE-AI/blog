@@ -33,3 +33,14 @@ newest first. Entries with the same date keep their order in the metadata. No
 article is pinned. Chart covers use `chartCover: true` with their image width and
 height so both desktop and mobile display the full chart. The homepage is static
 HTML and works without JavaScript. The check detects stale markup, missing local articles, and missing cover files.
+
+## Google Analytics
+
+`docs/analytics.js` shows the cookie banner and loads Google Analytics
+(`G-R9T4KDRR07`, the CALL-E property) only after a reader accepts analytics
+cookies. It sends data only from `blog.heycall-e.com`, never from local previews.
+Every new article page must include this line before `</head>`; the tests check it:
+
+```html
+<link rel="stylesheet" href="/analytics.css?v=1"/><script defer src="/analytics.js?v=1"></script>
+```

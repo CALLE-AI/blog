@@ -84,5 +84,19 @@
     "title": "Can ChatGPT make phone calls for me? Yes, with CALL-E",
     "description": "Most people can’t make calls with ChatGPT alone yet. See how CALL-E in ChatGPT plans the call, asks you to confirm, dials and reports back.",
     "chartCover": true
+  },
+  {
+    "url": "/i-hate-making-phone-calls/",
+    "image": {
+      "src": "/blog-hate-phone-calls.png",
+      "alt": "A ringing yellow smartphone illustration beside the words i don’t do phone calls. my agent does.",
+      "width": "1536",
+      "height": "1024"
+    },
+    "category": "Product",
+    "date": "2026-12-30",
+    "title": "I hate making phone calls. Can AI make them for me?",
+    "description": "Hate making phone calls? See how AI can call a business for you from ChatGPT, Claude or Muse, what it handles and where you still step in.",
+    "chartCover": true
   }
 ]
